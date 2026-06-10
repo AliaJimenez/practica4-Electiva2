@@ -1,15 +1,14 @@
 name: El Robot Avisador
 
 on:
-    push:
-        branches:
-        - main 
+  push:
+    branches:
+      - main 
 
 jobs:
-    enviar-notificacion:
-        runs-on: ubuntu-latest 
+  enviar-notificacion:
+    runs-on: ubuntu-latest 
 
-        steps:
-        - name: Mandar el mensaje mágico
-            # Usamos un comando llamado "curl" que funciona como un cartero rápido
-            run: curl -d "¡Hola! Alguien acaba de subir código nuevo a la rama main." ntfy.sh/devops-itla
+    steps:
+      - name: Mandar el mensaje mágico
+        run: curl -d "¡Hola! Alguien acaba de subir código nuevo a la rama main." https://ntfy.sh/devops-itla
